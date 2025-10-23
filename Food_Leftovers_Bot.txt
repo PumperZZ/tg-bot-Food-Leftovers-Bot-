@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 import logging
 import sqlite3
 import telebot
@@ -430,3 +429,4 @@ def products_nav(call):
 if __name__ == '__main__':
 	print("Бот запущен")
 	bot.polling(none_stop=True)
+
